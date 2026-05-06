@@ -1,0 +1,58 @@
+- !<AssetImportMetadata/bf8bfec7-bbd2-4a24-b31e-fb4950dd2bd6>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> a5147ea4-15aa-4368-8601-c5dacf954d4d
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> a5147ea4-15aa-4368-8601-c5dacf954d4d
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    USE_EASY_LENS: ""
+  AssetDataMap:
+    JavaScriptAsset: !<own> a0625c73-eef1-4949-b148-89714f0a702d
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/a0625c73-eef1-4949-b148-89714f0a702d>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: bf83a469-c94c-4f8c-be0d-a8852c623b6b
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    bday_bg: false
+    confetti_particles: false
+    face_retouch: false
+    final_color_grade: false
+    happy_birthday_title: false
+    photo_caption: false
+    photo_frame_left: false
+    subtle_sparkles: false
+    touch_capture: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - face_retouch: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      bday_bg: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      touch_capture: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      final_color_grade: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      subtle_sparkles: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      photo_frame_left: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      happy_birthday_title: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      confetti_particles: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      photo_caption: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}

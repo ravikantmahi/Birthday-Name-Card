@@ -1,0 +1,30 @@
+CollapsedEntities:
+  type: stringset
+  value:
+    size: 19
+    values:
+      - 1a636cd7-d178-4b7e-bb87-9b66ea711919
+      - 29d3e0ed-cc49-4f72-ba1f-1377c7da04d1
+      - 32966a6f-fe29-41b9-96dd-ec8e2db89934
+      - 3535a5f1-5234-4a8f-8613-7d771bfd9e5b
+      - 47844cbe-5481-420f-bc22-e1e8644f940f
+      - 49b21372-3f2c-4b53-9da8-b9088f580120
+      - 57beda77-1993-425c-8629-eb6f3ea4129b
+      - 6e08a86c-a23e-443e-b3a5-6cf8fc788355
+      - 7419ec67-84fc-4274-ab3f-82d2a931f86c
+      - 81ff50b8-843e-46f3-b927-fab203e017b2
+      - 92a24790-8cba-4392-a9b8-c93d15be28b9
+      - 99aed4a1-7b5b-4559-965c-193e38f2c33d
+      - a3aaa946-fc7c-4d0e-a1b6-9c8eab0bf4fb
+      - b05c736f-2043-421a-938c-1c3c9b4bc71c
+      - b1cc2aee-dfa5-4e81-936e-bfc20ba14504
+      - cf54e05b-3cb7-463f-98f4-1cf69f03d90a
+      - d7f0640f-f6ef-491b-ba9c-3cdbaa13cb20
+      - dcdbb3cf-a8c9-4426-bf81-38238d578c2d
+      - ee759417-6a72-4960-8ecf-c1001d159bd8
+  options: 4
+PinnedEntities:
+  type: uuids
+  value:
+    size: 0
+  options: 4

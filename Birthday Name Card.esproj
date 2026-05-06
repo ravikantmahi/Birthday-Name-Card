@@ -1,0 +1,54 @@
+studioVersion:
+  major: 5
+  minor: 20
+  patch: 0
+  build: 26040820
+  type: Public
+coreVersion: 356
+clientVersion: 13.86
+updateCheckpoint: 96
+sceneId: 0a1ccb1a-fe88-4fbb-9883-e3af3c75fd99
+metaInfo:
+  hints:
+    []
+  tags:
+    []
+  lensName: Birthday Name Card
+  lensDescriptors:
+    []
+  lensApplicableContext:
+    - live_camera
+    - reply_camera
+    - video_chat
+  lensApplicability:
+    - Front
+    - Back
+  lensClientCompatibilities:
+    - Mobile
+    - Web
+    - CameraKit
+  platformBundlesEnabled: false
+  iconHash: 4bc309d66320c4954b206974d2db4478
+  videoPreviewHash: 08902f090673c10093484cbdfbc500e5
+  fromTemplateName: Default
+  fromTemplateUrl: Lens Studio 5.20.0.26040820
+  activationCamera: Rear
+  sourceMapEnabled: false
+  shaderCacheInvalidationEnabled: false
+  usingMinClientVersions: false
+  androidMinClientVersion:
+    major: 0
+    minor: 0
+    patch: 0
+    build: 0
+  iOSMinClientVersion:
+    major: 0
+    minor: 0
+    patch: 0
+    build: 0
+  documentId: 00f9829d-44da-408e-aa9c-4e7f3b11fe18
+  originalDocumentId: f3d524c5-ac07-44a7-b03a-e07d591396ec
+  packageId: ""
+  packageVersion: ""
+  spkPrivilegeLevel: Generic
+  gluboEnabled: false

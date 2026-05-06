@@ -1,0 +1,21 @@
+CollapsedEntities:
+  type: stringset
+  value:
+    size: 15
+    values:
+      - Easy Lens
+      - Easy Lens/Generated Assets
+      - Easy Lens/Generated Assets/Light_Blue_Festive_Birthday_Background_With_Balloons__Confetti__Flags__And_Cake.jpeg
+      - Easy Lens/Lens Components
+      - Easy Lens/Lens Components/Adjust_5.12.lsc
+      - Easy Lens/Lens Components/Background_Image_5.11.2.0.lsc
+      - Easy Lens/Lens Components/Face Retouch_5.14.lsc
+      - Easy Lens/Lens Components/KiraKira Sparkle_5.17.1.lsc
+      - Easy Lens/Lens Components/Particles_5.12.0.0.lsc
+      - Easy Lens/Lens Components/PictureInPicture_5.11.0.lsc
+      - Easy Lens/Lens Components/Screen Text_5.12.lsc
+      - Easy Lens/Lens Components/Touch Events_5.11.lsc
+      - Easy Lens/LensController 2.js
+      - Easy Lens/LensController 3.js
+      - Easy Lens/LensController.js
+  options: 4
